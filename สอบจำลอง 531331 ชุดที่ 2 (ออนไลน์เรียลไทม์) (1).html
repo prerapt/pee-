@@ -1,0 +1,379 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>สอบจำลอง 531331 ชุดที่ 2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
+<style>
+/* layout: sticky timer bar, single exam column, answer-sheet navigator */
+:root{--bg:#eef1f5;--paper:#fff;--fg:#17202e;--mute:#586579;--line:#d3dae4;--accent:#1d4e9e;--accent-soft:#e4edfa;--on-accent:#fff;--ok:#14703f;--ok-soft:#e1f3e8;--bad:#b3261e;--bad-soft:#fbe9e7;--warn:#8a5a00;--warn-soft:#fdf0d2;
+--body:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10141b;--paper:#181e28;--fg:#e4e9f1;--mute:#97a3b6;--line:#2e3848;--accent:#82aef5;--accent-soft:#1f2f4b;--on-accent:#0c1422;--ok:#6fd09a;--ok-soft:#153024;--bad:#ff9389;--bad-soft:#3a1d1c;--warn:#f0c367;--warn-soft:#37290c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10141b;--paper:#181e28;--fg:#e4e9f1;--mute:#97a3b6;--line:#2e3848;--accent:#82aef5;--accent-soft:#1f2f4b;--on-accent:#0c1422;--ok:#6fd09a;--ok-soft:#153024;--bad:#ff9389;--bad-soft:#3a1d1c;--warn:#f0c367;--warn-soft:#37290c;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+*{box-sizing:border-box}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main.wrap{max-width:792px;padding-block:20px 48px;display:flex;flex-direction:column;gap:16px}
+#bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--paper);border-bottom:2px solid var(--accent);z-index:9}
+#bar .wrap{max-width:792px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:8px}
+#clock{font:600 26px/1.1 var(--mono);font-variant-numeric:tabular-nums}
+#bar.low #clock{color:var(--bad)}
+#prog{font-size:13px;color:var(--mute)}
+h1{font-size:26px;line-height:1.35;margin:0;text-wrap:balance}
+h2{font-size:19px;margin:20px 0 0;color:var(--accent)}
+h3{font-size:17px;margin:0}
+p{margin:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0;scroll-margin-top:90px}
+.mute{color:var(--mute);font-size:14px}
+button{font:600 15px var(--body);padding:9px 18px;border-radius:6px;border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);cursor:pointer}
+button.ghost{background:transparent;color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:500}
+input[type=text],input[type=number],textarea{font:16px var(--body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:8px 10px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.opt input{position:absolute;opacity:0}
+.opt b{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--mute);display:grid;place-items:center;font-size:14px;line-height:1}
+.opt:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.opt:has(input:checked) b{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt:has(input:focus-visible){outline:3px solid var(--accent)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)!important}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)!important}
+.opt.right b{background:var(--ok)!important;border-color:var(--ok)!important;color:var(--paper)!important}
+.opt.wrong b{background:var(--bad)!important;border-color:var(--bad)!important;color:var(--paper)!important}
+.done .opt{cursor:default}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;border-radius:4px;padding:1px 9px}
+.tag.ok{background:var(--ok-soft);color:var(--ok)}.tag.bad{background:var(--bad-soft);color:var(--bad)}
+.sol{background:var(--accent-soft);border-radius:6px;padding:12px 14px;overflow-wrap:anywhere}
+.sol ul{margin:4px 0;padding-left:20px}
+.flag{align-self:flex-start;padding:3px 10px;font-size:13px;border:1px solid var(--line);background:transparent;color:var(--mute)}
+.flag[aria-pressed=true]{background:var(--warn-soft);color:var(--warn);border-color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.grid a{text-align:center;padding:5px 0;border:1px solid var(--line);border-radius:4px;color:var(--fg);text-decoration:none;font:500 13px var(--mono)}
+.grid a.a{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.grid a.m{background:var(--warn-soft);color:var(--warn);border-color:var(--warn)}
+.grid a.right{background:var(--ok-soft);color:var(--ok);border-color:var(--ok)}
+.grid a.wrong{background:var(--bad-soft);color:var(--bad);border-color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{border:1px solid var(--line);padding:4px 10px;text-align:left;white-space:nowrap}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:10px}
+.part{display:flex;flex-direction:column;gap:8px;border-top:1px dashed var(--line);padding-top:12px}
+canvas{width:100%;max-width:340px;aspect-ratio:1;border:1px solid var(--line);border-radius:6px;background:#fff;touch-action:none;cursor:crosshair}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row input[type=number]{width:90px}
+.score{font:600 42px/1.1 var(--mono);color:var(--accent)}
+img.draw{max-width:340px;width:100%;background:#fff;border:1px solid var(--line);border-radius:6px}
+svg.cube{width:100%;max-width:300px;color:var(--fg)}
+
+/* ===== cartoon theme ===== */
+:root{--bg:#dcefff;--paper:#fff;--fg:#1b2347;--mute:#56618a;--line:#c9d4f5;--accent:#4458ff;--accent-soft:#e6eaff;--on-accent:#fff;--ok:#0f7a4d;--ok-soft:#d9f7e8;--bad:#c4234b;--bad-soft:#ffe1e8;--warn:#8a5a00;--warn-soft:#fff0bf;--ink:#1b2347;--pink:#ff6b9a;--sun:#ffd23f;--mint:#2fd3a0;--head:"Kanit","IBM Plex Sans Thai",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1433;--paper:#1a2150;--fg:#eef1ff;--mute:#a9b4e6;--line:#343e7a;--accent:#9db0ff;--accent-soft:#2a3375;--on-accent:#0e1330;--ok:#6fe0aa;--ok-soft:#14392d;--bad:#ff9db3;--bad-soft:#43192a;--warn:#ffd27a;--warn-soft:#3d2e0c;--ink:#06091f}}
+:root[data-theme="dark"]{--bg:#0f1433;--paper:#1a2150;--fg:#eef1ff;--mute:#a9b4e6;--line:#343e7a;--accent:#9db0ff;--accent-soft:#2a3375;--on-accent:#0e1330;--ok:#6fe0aa;--ok-soft:#14392d;--bad:#ff9db3;--bad-soft:#43192a;--warn:#ffd27a;--warn-soft:#3d2e0c;--ink:#06091f}
+body{background:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--accent) 22%,transparent) 1.5px,transparent 0) 0 0/24px 24px,var(--bg)}
+h1,h2,h3{font-family:var(--head);font-weight:700}
+h1{font-size:28px}
+.card{border:3px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink)}
+#bar{border-bottom:3px solid var(--ink)}
+button{font-family:var(--head);font-weight:600;border:3px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+button:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+button:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+button.ghost{background:var(--paper);color:var(--fg)}
+button.flag{box-shadow:none;border-width:2px;font-weight:500}
+.opt{border:2.5px solid var(--line);border-radius:14px;transition:transform .12s}
+.opt:hover{transform:translateX(3px)}
+.opt:has(input:checked){border-color:var(--ink);background:var(--sun);color:#1b2347}
+.opt:has(input:checked) b{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid a{border-radius:10px;border-width:2px}
+.tag{border-radius:999px}
+.sol{border:2px dashed var(--accent)}
+input[type=text],input[type=number],textarea{border:2.5px solid var(--line);border-radius:12px}
+.score{font-family:var(--head)}
+/* mini mascot in the timer bar */
+.clk{display:flex;align-items:center;gap:10px}
+.mini{position:relative;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff8 0 18%,transparent 36%),var(--pink);border:3px solid var(--ink);flex:none}
+.mini u,.ball u{position:absolute;top:36%;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 58% 58%,#1b2347 0 3px,#fff 3.5px);animation:blink 4s infinite}
+.mini u{width:8px;height:8px;top:34%}.mini u:first-child,.ball u:first-child{left:22%}.mini u:last-child,.ball u:last-child{right:22%}
+.mini.hop{animation:hop .5s}
+@keyframes hop{30%{transform:translateY(-12px) scale(.9,1.12)}60%{transform:translateY(0) scale(1.15,.85)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+/* 3D crystal (BCC unit cell with cartoon atoms) */
+.stage{height:200px;perspective:760px;display:grid;place-items:center;position:relative}
+.stage::after{content:"";position:absolute;bottom:8px;width:130px;height:18px;border-radius:50%;background:var(--ink);opacity:.22;filter:blur(5px)}
+.crys{position:relative;width:120px;height:120px;transform-style:preserve-3d;animation:spin 14s linear infinite}
+.crys i{position:absolute;inset:0;border:3px solid var(--ink);border-radius:6px;background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.at{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;animation:unspin 14s linear infinite}
+.ball{position:absolute;left:-20px;top:-20px;width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);background:radial-gradient(circle at 32% 28%,#fff9 0 16%,transparent 34%),var(--c);animation:bob 2.2s ease-in-out infinite;animation-delay:var(--d)}
+.ball::after{content:"";position:absolute;left:50%;bottom:20%;width:12px;height:6px;margin-left:-6px;border:2.5px solid var(--ink);border-top:0;border-radius:0 0 12px 12px}
+.ball.big{width:50px;height:50px;left:-25px;top:-25px}
+.party .crys,.party .at{animation-duration:4s}
+.party .ball{animation-duration:.7s}
+@keyframes spin{from{transform:rotateX(-22deg) rotateY(0)}to{transform:rotateX(-22deg) rotateY(360deg)}}
+@keyframes unspin{from{transform:translate3d(var(--x),var(--y),var(--z)) rotateY(0) rotateX(22deg)}to{transform:translate3d(var(--x),var(--y),var(--z)) rotateY(-360deg) rotateX(22deg)}}
+@keyframes bob{50%{transform:translateY(-7px) scale(1.06,.94)}}
+.cheer{font:600 18px var(--head);text-align:center;margin:0}
+.conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:20}
+.conf s{position:absolute;top:-16px;width:10px;height:14px;border:2px solid var(--ink);animation:fall var(--t) ease-in forwards}
+@keyframes fall{to{transform:translate(var(--dx),105vh) rotate(720deg)}}
+/* live leaderboard */
+.lb h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:6px;font:600 13px var(--head);background:var(--ok-soft);color:var(--ok);border:2px solid var(--ok);border-radius:999px;padding:0 10px}
+.live i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25;transform:scale(1.6)}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{padding:5px 14px;font-size:14px;box-shadow:2px 2px 0 var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--sun);color:#1b2347}
+ol.lr{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.lr li{display:grid;grid-template-columns:36px 1fr auto auto;gap:10px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-variant-numeric:tabular-nums}
+.lr li.me{border-color:var(--ink);background:var(--sun);color:#1b2347}
+.lr .rk{font:600 17px var(--head);text-align:center}
+.lr .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lr em{font-style:normal;font-size:12px;background:var(--ink);color:#fff;border-radius:999px;padding:0 8px}
+.lr b{font-family:var(--head)}
+.lr .tm{color:var(--mute);font-size:13px;min-width:48px;text-align:right}.lr li.me .tm{color:#3a3f63}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.sg div{border:2px solid var(--line);border-radius:14px;padding:8px 12px}
+.sg b{display:block;font:700 26px/1.2 var(--head);color:var(--accent)}
+.sg span{font-size:13px;color:var(--mute)}
+.hist{display:flex;align-items:flex-end;gap:8px;height:90px}
+.hist div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:2px;height:100%;font-size:12px}
+.hist i{display:block;width:100%;background:var(--pink);border:2px solid var(--ink);border-radius:8px 8px 0 0;min-height:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.conf{display:none}}
+</style>
+<div id="bar" hidden><div class="wrap"><div class="clk"><span class="mini" id="mini"><u></u><u></u></span><div><div id="clock">2:00:00</div><div id="prog"></div></div></div><div class="row"><button class="ghost" id="toNav">กระดาษคำตอบ</button><button id="submitTop">ส่งข้อสอบ</button></div></div></div>
+<main class="wrap" id="app"></main>
+<script>
+const K=['ก','ข','ค','ง'], DUR=2*3600e3, KEY='mc531331-set2';
+// [question, [options], answer index, explanation]
+const Q=[
+['อะตอมของธาตุหนึ่งมี mass number = 64 และ atomic number = 29 มีจำนวนโปรตอนและนิวตรอนเท่าใด',['29 และ 29','29 และ 35','35 และ 29','64 และ 29'],1,'p = เลขอะตอม = 29, n = 64 − 29 = 35'],
+['ไอโซโทป (isotope) ของธาตุเดียวกันมีสิ่งใดที่แตกต่างกัน',['จำนวนโปรตอน','เลขอะตอม','จำนวนอิเล็กตรอนในอะตอมเป็นกลาง','จำนวนนิวตรอน'],3,'isotope: จำนวนโปรตอนเท่ากัน จำนวนนิวตรอนไม่เท่ากัน'],
+['ข้อใดแสดง electronic configuration ของไทเทเนียม (Ti, เลขอะตอม 22)',['1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p²','1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴','1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d²','1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d³'],2,'เติม 4s² ก่อน 3d² รวม 22 ตัว'],
+['ข้อใดเรียงลำดับค่า Electronegativity ของ Mg, Si, S และ Cl จาก<u>มากไปน้อย</u> ได้ถูกต้อง',['Cl, S, Si, Mg','Mg, Si, S, Cl','S, Cl, Si, Mg','Cl, Si, S, Mg'],0,'EN เพิ่มจากซ้ายไปขวาในคาบเดียวกัน: Cl > S > Si > Mg'],
+['พันธะที่เกิดจากการใช้อิเล็กตรอนร่วมกัน (EN ต่างกันน้อย) และพบมากใน polymer และ ceramic คือข้อใด',['พันธะโลหะ','พันธะไอออนิก','พันธะโคเวเลนต์','พันธะแวนเดอร์วาลส์'],2,'โคเวเลนต์ใช้อิเล็กตรอนร่วมกัน พบใน polymer และ ceramic'],
+['โครงผลึกในข้อใด<u>ไม่อยู่</u>ใน 14 Bravais lattice',['Body Centered Cubic','Base Centered Cubic','Face Centered Orthorhombic','Base Centered Monoclinic'],1,'Cubic มีแค่ Simple, Body, Face (ไม่มี Base Centered)'],
+['หน่วยเซลล์ที่มี a = b = c และ α = β = γ ≠ 90° คือโครงผลึกชนิดใด',['Cubic','Tetragonal','Hexagonal','Rhombohedral'],3,'Rhombohedral: a = b = c, α = β = γ ≠ 90°'],
+['จำนวนอะตอมภายในหนึ่งหน่วยเซลล์ของ Simple Cubic และ Body Centered Cubic เป็นเท่าใด ตามลำดับ',['1 และ 4','2 และ 4','1 และ 2','2 และ 2'],2,'SC = 1, BCC = (1/8)(8) + 1 = 2'],
+['Atomic Packing Factor ของโลหะทังสเตน (W) บริสุทธิ์ มีค่าเท่าใด',['0.68','0.52','0.74','0.76'],0,'W เป็น BCC → APF = 0.68'],
+['ระนาบหนึ่งตัดแกน x ที่ 1/3, ตัดแกน y ที่ 1 และขนานกับแกน z ระนาบนี้มี Miller index ตามข้อใด',['(1 3 0)','(3 3 1)','(1 0 3)','(3 1 0)'],3,'ส่วนกลับของ 1/3, 1, ∞ = 3, 1, 0 → (310)'],
+['ระนาบหนึ่งตัดแกน x ที่ −1, ตัดแกน y ที่ 1/2 และตัดแกน z ที่ 1 ระนาบนี้มี Miller index ตามข้อใด',['(1 2 1)','(−1 2 1)','(−2 1 2)','(2 1 −1)'],1,'ส่วนกลับของ −1, 1/2, 1 = −1, 2, 1 → (−1 2 1)'],
+['เวกเตอร์ A มีหางอยู่ที่ (1, 0, 0) และหัวอยู่ที่ (0, 1/2, 1/2) ทิศทางใดมีทิศ<u>ตรงข้าม</u>กับเวกเตอร์ A',['[2 −1 −1]','[−2 1 1]','[2 1 1]','[−2 −1 −1]'],0,'หัว − หาง = (−1, 1/2, 1/2) ×2 = [−2 1 1] ทิศตรงข้ามคือ [2 −1 −1]'],
+['ระยะห่างระหว่างระนาบ (111) ของโลหะเงิน (Ag) มีค่าเท่าใด',['0.118 nm','0.236 Å','0.236 nm','0.409 nm'],2,'a = 2√2(0.1445) = 0.4087 nm, d = 0.4087/√3 = 0.236 nm'],
+['ระยะห่างระหว่างระนาบ (110) ของโลหะทังสเตน (W) มีค่าเท่าใด',['0.158 nm','0.224 nm','0.317 nm','0.183 nm'],1,'a = 4(0.1371)/√3 = 0.3166 nm, d = 0.3166/√2 = 0.224 nm'],
+['ข้อใดคือระนาบเลื่อน (slip plane) ของนิกเกิล (Ni)',['{111}','{100}','{110}','{121}'],0,'Ni เป็น FCC → slip plane {111}'],
+['หากให้ความต่างศักย์เร่งแก่อิเล็กตรอนปฐมภูมิ 25 kV อิเล็กตรอนจะมีพลังงานเป็นเท่าใด',['25 kV','12.5 keV','50 keV','25 keV'],3,'อิเล็กตรอนที่ถูกเร่งด้วย 25 kV มีพลังงาน 25 keV'],
+['Kα X-ray เกิดขึ้นเมื่ออิเล็กตรอนในอะตอมเปลี่ยนระดับพลังงานอย่างไร',['ตกจากชั้น M ลงมาชั้น K','ตกจากชั้น L ลงมาชั้น K','ขึ้นจากชั้น K ไปชั้น L','ตกจากชั้น N ลงมาชั้น K'],1,'Kα: L → K, Kβ: M → K'],
+['ข้อใดถูกต้องเกี่ยวกับ continuous X-ray (white X-ray)',['มีความยาวคลื่นเพียงค่าเดียว','เกิดจากอิเล็กตรอนตกชั้นวงโคจร','มีหลายความยาวคลื่นต่อเนื่อง ไม่มีพลังงานแน่นอน','ใช้ใน XRD เพราะเป็น monochromatic'],2,'continuous X-ray ไม่มีพลังงานแน่นอน (characteristic X-ray เท่านั้นที่จำเพาะ)'],
+['X-ray tube อยู่นิ่งกับที่ ส่วน sample และ detector เป็นตัวหมุน เป็น geometry แบบใด',['Bragg-Brentano (θ−2θ)','Bragg-Brentano (θ−θ)','Debye-Scherrer (θ−2θ)','Debye-Scherrer (θ−θ)'],0,'θ−2θ: tube นิ่ง, sample กับ detector หมุน'],
+['ข้อใดถูกต้องเกี่ยวกับ peak broadening ใน XRD',['เกิดจากเกรนที่มีขนาดใหญ่มาก','ทำให้พีคแคบลง','ไม่เกี่ยวข้องกับขนาดเกรน','เกิดจากผลึกขนาดเล็กระดับนาโน (< 100 nm) และ/หรือ lattice strain'],3,'เกรนเล็กกว่า 100 nm หรือมี strain ทำให้พีคกว้างขึ้น'],
+['ข้อใดเรียงลำดับคลื่นแม่เหล็กไฟฟ้าจาก<u>ความถี่มากไปน้อย</u> ได้ถูกต้อง',['X-ray, UV, Visible, Infrared','Infrared, Visible, UV, X-ray','Visible, UV, X-ray, Infrared','UV, X-ray, Visible, Infrared'],0,'ความถี่: X-ray > UV > Visible > IR'],
+['พลังงานของโฟตอนที่มีความยาวคลื่น 550 nm เป็นเท่าใด',['3.61×10⁻²⁵ J','3.61×10⁻¹⁹ J','1.20×10⁻¹⁹ J','1.82×10⁻¹⁹ J'],1,'E = hc/λ = (6.626×10⁻³⁴)(3×10⁸)/(550×10⁻⁹) = 3.61×10⁻¹⁹ J'],
+['ข้อใด<u>ไม่ถูกต้อง</u> เกี่ยวกับ Optical Emission Spectrometer (OES)',['ใช้ spark หรือ arc ให้ความร้อนกระตุ้นอะตอมจาก ground state ไป excited state','ความยาวคลื่นของแสงที่ปลดปล่อยบอกชนิดของธาตุ','ความเข้มของแสงบอกปริมาณของธาตุ','ต้องย่อยชิ้นงานด้วยกรดให้เป็นสารละลายก่อนวิเคราะห์'],3,'ข้อ ง. เป็นของ AAS ส่วน OES ใช้ชิ้นงานแข็งผิวเรียบสะอาดโดยตรง'],
+['Atomic Absorption Spectroscopy (AAS) อาศัยหลักการวัดสิ่งใด',['แสงที่ปลดปล่อยจากอะตอม','การเลี้ยวเบนของรังสี','การดูดกลืนพลังงานจำเพาะโดย free atom','การสะท้อนของแสง'],2,'AAS วัดการดูดกลืนพลังงานจำเพาะของ free atom'],
+['การเตรียมตัวอย่างโลหะแข็งสำหรับวิเคราะห์ด้วย AAS ทำอย่างไร',['ขัดผิวชิ้นงานให้เรียบสะอาด','ย่อยด้วยกรดหรือเบสแก่ให้ละลายหมดเป็นสารละลาย ไม่เหลือตะกอน','ใส่ชิ้นงานแข็งเข้าเครื่องโดยตรง','ตัดชิ้นงานแล้วกัดผิวด้วยไฟฟ้าเคมี'],1,'ต้องย่อยด้วยกรด/เบสแก่ให้ละลายหมด ห้ามมีตะกอน']];
+
+const CUBE=`<svg class="cube" viewBox="0 0 260 240" role="img" aria-label="ระนาบ (011) ในหน่วยเซลล์ลูกบาศก์">
+<g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M50 90H170V210H50ZM50 90L100 50H220L170 90M220 50V170L170 210"/><path stroke-dasharray="4 4" d="M100 50V170H220M100 170L50 210"/></g>
+<polygon points="220,170 100,50 50,90 170,210" fill="var(--accent)" fill-opacity=".35" stroke="var(--accent)" stroke-width="2.5"/>
+<g fill="currentColor" font-size="13"><text x="36" y="226">x</text><text x="228" y="174">y</text><text x="96" y="40">z</text></g></svg>`;
+
+// essay: [title, intro, [[label, points, prompt, solution]]]
+const E=[
+['ข้อ 1 (10 คะแนน)','อะลูมิเนียม (Al) มีโครงสร้างผลึกแบบ FCC',[
+['ก',3,'คำนวณจำนวนอะตอมต่อหนึ่งหน่วยเซลล์','FCC: (1/8)(8) + (1/2)(6) = 1 + 3 = <b>4 อะตอม/unit cell</b>'],
+['ข',3,'คำนวณ lattice parameter (a)','a = 2√2 R = 2√2(0.1431) = <b>0.405 nm</b>'],
+['ค',4,'คำนวณ Atomic Packing Factor','APF = [4 × (4/3)πR³] / a³ = (4 × 4.189 × 0.1431³) / 0.405³ ≈ 0.0491 / 0.0663 = <b>0.74</b><br><span class="mute">เกณฑ์: สูตร 1, แทนค่า 2, คำตอบ 1</span>']]],
+['ข้อ 2 (15 คะแนน)','ทังสเตน (W) มีโครงสร้างผลึกแบบ BCC',[
+['ก',3,'คำนวณ lattice parameter ของ W','a = 4R/√3 = 4(0.1371)/√3 = <b>0.317 nm</b>'],
+['ข',3,'ระนาบหนึ่งตัดแกน x = 1/2, y = ∞, z = 1 จงหา Miller index','ส่วนกลับของ 1/2, ∞, 1 = 2, 0, 1 → <b>(201)</b>'],
+['ค',4,'คำนวณระยะห่างระหว่างระนาบ d ของระนาบในข้อ ข)','d = a/√(h²+k²+l²) = 0.3166/√(2²+0²+1²) = 0.3166/√5 = <b>0.142 nm</b>'],
+['ง',3,'เวกเตอร์มีหางที่ (0, 1, 0) และหัวที่ (1/2, 0, 1) จงหา Miller index ของทิศทาง','หัว − หาง = (1/2 − 0, 0 − 1, 1 − 0) = (1/2, −1, 1) คูณ 2 → <b>[1 −2 2]</b>'],
+['จ',2,'จงเขียนภาพระนาบ (011) ในหน่วยเซลล์ลูกบาศก์','ระนาบ (011) ตัดแกน x ที่ ∞, y ที่ 1, z ที่ 1 จึงขนานแกน x และผ่านจุด (0,1,0), (0,0,1), (1,1,0), (1,0,1)<br>'+CUBE]]],
+['ข้อ 3 (20 คะแนน)','ตัวอย่างอะลูมิเนียม (Al, FCC, R = 0.1431 nm) ถูกวิเคราะห์ด้วย X-ray diffractometer โดยใช้ Cu Kα (λ = 0.1542 nm) พบพีคที่ 2θ = 38.5°, 44.8° และ 65.2° ซึ่งตรงกับระนาบ (111), (200) และ (220) ตามลำดับ',[
+['ก',8,'คำนวณระยะห่างระหว่างระนาบ d ของแต่ละพีค (first order)','θ = 2θ/2, d = λ/(2 sinθ), n = 1<ul><li>(111): θ = 19.25°, sinθ = 0.3297, d = <b>0.2339 nm</b></li><li>(200): θ = 22.4°, sinθ = 0.3811, d = <b>0.2023 nm</b></li><li>(220): θ = 32.6°, sinθ = 0.5388, d = <b>0.1431 nm</b></li></ul><span class="mute">เกณฑ์ในไฟล์: แต่ละพีค θ 1, sinθ 1, d 1 คะแนน ลืมหาร 2 หัก 1 คะแนน (รวมตามเกณฑ์ได้ 9 แต่ข้อนี้เต็ม 8)</span>'],
+['ข',6,'คำนวณ lattice parameter จากแต่ละพีค และหาค่าเฉลี่ย','a = d√(h²+k²+l²)<ul><li>(111): 0.2339 × √3 = 0.4051 nm</li><li>(200): 0.2023 × 2 = 0.4046 nm</li><li>(220): 0.1431 × √8 = 0.4047 nm</li></ul>ค่าเฉลี่ย ≈ <b>0.405 nm</b>'],
+['ค',3,'คำนวณ lattice parameter จากรัศมีอะตอมในตาราง แล้วเปรียบเทียบกับค่าที่ได้จาก XRD','a = 2√2 R = 2√2(0.1431) = <b>0.405 nm</b> ใกล้เคียงกับค่าจาก XRD มาก (ต่างกันน้อยกว่า 0.1%)'],
+['ง',3,'ดัชนี (hkl) ของทั้ง 3 พีคบอกอะไรเกี่ยวกับโครงสร้างผลึก (FCC หรือ BCC) จงอธิบาย','(111), (200), (220) มี h, k, l เป็นคี่ทั้งหมดหรือคู่ทั้งหมด ไม่ปะปนกัน ซึ่งเป็นลักษณะของ <b>FCC</b> (ถ้าเป็น BCC จะเห็นพีคที่ h+k+l เป็นเลขคู่ เช่น (110), (200), (211)) จึงสรุปว่าตัวอย่างเป็น FCC สอดคล้องกับ Al']]]];
+const EMAX=45, TOTAL=70;
+
+const REF=`<details class="card"><summary>ค่าคงที่และสูตรที่ให้ในข้อสอบ</summary>
+<p>h = 6.626×10⁻³⁴ J·s, c = 3×10⁸ m/s<br>Cu Kα: λ = 0.1542 nm</p>
+<div class="scroll"><table><tr><th>โลหะ</th><th>โครงสร้าง</th><th>R (nm)</th></tr>${[['Al','FCC','0.1431'],['Ag','FCC','0.1445'],['Cu','FCC','0.1278'],['Au','FCC','0.1442'],['Ni','FCC','0.1246'],['Fe (α)','BCC','0.1241'],['Cr','BCC','0.1249'],['W','BCC','0.1371']].map(r=>'<tr><td>'+r.join('</td><td>')+'</td></tr>').join('')}</table></div>
+<p>SC: a = 2R · BCC: a = 4R/√3 · FCC: a = 2√2 R<br>d (cubic) = a/√(h²+k²+l²) · nλ = 2d sinθ<br>APF = (N·V<sub>อะตอม</sub>)/V<sub>unit cell</sub></p></details>`;
+
+let S=null, tick=null;
+const fresh=()=>({status:'idle',name:'',sid:'',seat:'',start:0,end:0,used:0,mc:{},flag:{},es:{},draw:'',self:{},auto:false,nick:'',pub:false});
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+S=Object.assign(fresh(),S||{});
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hms=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/3600)+':'+String(Math.floor(s/60)%60).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const go=id=>document.getElementById(id).scrollIntoView({behavior:'smooth'});
+const answered=()=>Object.keys(S.mc).length;
+const partKeys=E.flatMap((e,i)=>e[2].map(p=>i+p[0]));
+
+function intro(){
+ $('#bar').hidden=true;
+ app.innerHTML=`<div class="card"><h1>ข้อสอบชุดที่ 2<br>531331 Material Characterization</h1>
+ <p>ปิดตำรา · เวลา 2 ชั่วโมง · ปรนัย 25 ข้อ (25 คะแนน) + อัตนัย 3 ข้อ (45 คะแนน) · รวม 70 คะแนน</p>
+ <label class="f">ชื่อ-สกุล<input type="text" id="name"></label><label class="f">รหัสนักศึกษา<input type="text" id="sid"></label><label class="f">เลขที่นั่งสอบ<input type="text" id="seat"></label>
+ <ul class="mute"><li>เริ่มจับเวลาเมื่อกดปุ่ม หยุดเวลาไม่ได้ และส่งอัตโนมัติเมื่อหมดเวลา</li><li>เฉลยจะแสดงหลังส่งข้อสอบ</li><li>ปรนัยตรวจอัตโนมัติ ส่วนอัตนัยให้คะแนนตัวเองโดยเทียบกับเฉลย</li><li>เตรียมเครื่องคิดเลขและกระดาษทด</li></ul>
+ <button id="start">เริ่มทำข้อสอบ</button></div>`;
+ ['name','sid','seat'].forEach(k=>{$('#'+k).value=S[k];$('#'+k).oninput=e=>{S[k]=e.target.value;save()}});
+ $('#start').onclick=()=>{S.status='run';S.start=Date.now();S.end=S.start+DUR;save();exam();scrollTo(0,0)};
+}
+const qcard=(q,i,done)=>{const a=S.mc[i];return `<div class="card${done?' done':''}" id="q${i}">
+ ${done?`<span class="tag ${a===q[2]?'ok':'bad'}">${a===q[2]?'ถูก +1':a===undefined?'ไม่ได้ตอบ':'ผิด'}</span>`:''}
+ <p><b>${i+1}.</b> ${q[0]}</p>
+ ${q[1].map((o,j)=>`<label class="opt${done?(j===q[2]?' right':j===a?' wrong':''):''}"><input type="radio" name="q${i}" id="q${i}_${j}" value="${j}" ${a===j?'checked':''} ${done?'disabled':''}><b>${K[j]}</b><span>${o}${done&&j===a?' <small>(คำตอบของคุณ)</small>':''}</span></label>`).join('')}
+ ${done?`<div class="sol"><b>เฉลย ${K[q[2]]}.</b> ${q[3]}</div>`:`<button class="flag" data-f="${i}" aria-pressed="${!!S.flag[i]}">ทำเครื่องหมายกลับมาดู</button>`}</div>`};
+
+function exam(){
+ $('#bar').hidden=false;
+ app.innerHTML=REF+`<div class="card" id="nav"><h3>กระดาษคำตอบ</h3><div class="grid">${Q.map((q,i)=>`<a href="#q${i}" data-n="${i}">${i+1}</a>`).join('')}</div><p class="mute">สีน้ำเงิน = ตอบแล้ว · สีเหลือง = ทำเครื่องหมายไว้</p><div class="row">${E.map((e,i)=>`<button class="ghost" data-go="e${i}">อัตนัยข้อ ${i+1}</button>`).join('')}</div></div>
+ <h2>ส่วนที่ 1 ปรนัย (ข้อละ 1 คะแนน)</h2>${Q.map((q,i)=>qcard(q,i,false)).join('')}
+ <h2>ส่วนที่ 2 อัตนัย</h2><p class="mute">พิมพ์วิธีทำและคำตอบ ใช้ ^ แทนยกกำลังและ sqrt แทนรากได้ หรือเขียนลงกระดาษก็ได้</p>
+ ${E.map((e,i)=>`<div class="card" id="e${i}"><h3>${e[0]}</h3><p>${e[1]}</p>${e[2].map(p=>{const k=i+p[0];return `<div class="part"><label for="es${k}"><b>${p[0]})</b> ${p[2]} (${p[1]} คะแนน)</label>${k==='1จ'?`<p class="mute">วาดบนลูกบาศก์ด้านล่าง</p><canvas id="cv" width="600" height="600" aria-label="พื้นที่วาดระนาบ"></canvas><div class="row"><button class="ghost" id="clr">ล้างภาพ</button></div>`:''}<textarea id="es${k}" data-es="${k}" placeholder="${k==='1จ'?'คำอธิบายเพิ่มเติม (ถ้ามี)':'แสดงวิธีทำ'}">${esc(S.es[k]||'')}</textarea></div>`}).join('')}</div>`).join('')}
+ <button id="submitEnd">ส่งข้อสอบ</button><div id="confirm" class="card" hidden></div>`;
+ app.querySelectorAll('input[type=radio]').forEach(r=>r.onchange=()=>{S.mc[r.name.slice(1)]=+r.value;save();marks()});
+ app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{const i=b.dataset.f;S.flag[i]=!S.flag[i];b.setAttribute('aria-pressed',S.flag[i]);save();marks()});
+ app.querySelectorAll('[data-es]').forEach(t=>t.oninput=()=>{S.es[t.dataset.es]=t.value;save();marks()});
+ app.querySelectorAll('[data-n]').forEach(a=>a.onclick=ev=>{ev.preventDefault();go('q'+a.dataset.n)});
+ app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+ $('#submitEnd').onclick=ask;
+ canvas();marks();clearInterval(tick);tick=setInterval(clock,500);clock();
+}
+function canvas(){
+ const c=$('#cv'),x=c.getContext('2d');
+ const base=()=>{x.fillStyle='#fff';x.fillRect(0,0,600,600);x.strokeStyle='#667';x.lineWidth=2;x.setLineDash([]);x.beginPath();
+  x.rect(120,220,260,260);[[120,220,220,120],[220,120,480,120],[480,120,380,220],[480,120,480,380],[480,380,380,480]].forEach(l=>{x.moveTo(l[0],l[1]);x.lineTo(l[2],l[3])});x.stroke();
+  x.setLineDash([8,8]);x.beginPath();x.moveTo(220,120);x.lineTo(220,380);x.lineTo(480,380);x.moveTo(220,380);x.lineTo(120,480);x.stroke();x.setLineDash([]);
+  x.fillStyle='#334';x.font='28px sans-serif';x.fillText('x',90,515);x.fillText('y',505,390);x.fillText('z',212,95)};
+ base();if(S.draw){const im=new Image();im.onload=()=>x.drawImage(im,0,0);im.src=S.draw}
+ let down=false;
+ const pt=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*600/r.width,(e.clientY-r.top)*600/r.height]};
+ c.onpointerdown=e=>{down=true;c.setPointerCapture(e.pointerId);x.strokeStyle='#1d4e9e';x.lineWidth=5;x.lineCap='round';x.beginPath();x.moveTo(...pt(e))};
+ c.onpointermove=e=>{if(down){x.lineTo(...pt(e));x.stroke()}};
+ c.onpointerup=c.onpointercancel=()=>{if(down){down=false;S.draw=c.toDataURL();save();marks()}};
+ $('#clr').onclick=()=>{S.draw='';base();save();marks()};
+}
+const esDone=()=>partKeys.filter(k=>(S.es[k]||'').trim()||(k==='1จ'&&S.draw)).length;
+function marks(){
+ app.querySelectorAll('[data-n]').forEach(a=>{const i=a.dataset.n;a.className=S.flag[i]?'m':i in S.mc?'a':''});
+ $('#prog').textContent=`ปรนัย ${answered()}/25 · อัตนัย ${esDone()}/${partKeys.length} ข้อย่อย`;
+}
+function clock(){
+ if(S.status!=='run')return;
+ const left=S.end-Date.now();$('#clock').textContent=hms(left);$('#bar').classList.toggle('low',left<=600e3);
+ if(left<=0)finish(true);
+}
+function ask(){
+ const c=$('#confirm');c.hidden=false;
+ c.innerHTML=`<h3>ยืนยันส่งข้อสอบ?</h3><p>ปรนัยยังไม่ตอบ ${25-answered()} ข้อ · อัตนัยยังว่าง ${partKeys.length-esDone()} ข้อย่อย · ส่งแล้วแก้ไขไม่ได้</p><div class="row"><button id="yes">ส่งเลย</button><button class="ghost" id="no">กลับไปทำต่อ</button></div>`;
+ $('#yes').onclick=()=>finish(false);$('#no').onclick=()=>c.hidden=true;c.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function finish(auto){
+ clearInterval(tick);S.status='done';S.auto=auto;S.used=Math.min(Date.now(),S.end)-S.start;save();result();scrollTo(0,0);
+}
+function result(){
+ $('#bar').hidden=true;
+ const mc=Q.filter((q,i)=>S.mc[i]===q[2]).length;
+ app.innerHTML=`<div class="card"><h1>ผลสอบ</h1>${S.name||S.sid||S.seat?`<p>${esc([S.name,S.sid&&'รหัส '+S.sid,S.seat&&'ที่นั่ง '+S.seat].filter(Boolean).join(' · '))}</p>`:''}
+ ${S.auto?'<span class="tag bad">หมดเวลา ระบบส่งให้อัตโนมัติ</span>':''}
+ <div><div class="mute">ปรนัย</div><div class="score">${mc}/25</div></div>
+ <p>${mc>=20?'ถึงเกณฑ์แนะนำของปรนัยแล้ว (20/25 ขึ้นไป)':`ยังขาดอีก ${20-mc} ข้อจะถึงเกณฑ์แนะนำ 20/25`}</p>
+ <p>อัตนัย (ให้คะแนนตัวเอง): <b id="esum"></b><br>คะแนนรวม: <b id="tsum"></b><br>เวลาที่ใช้: <b>${hms(S.used)}</b></p>
+ <p class="mute">เกณฑ์ประเมินตัวเอง: อัตนัยข้อ 1 และ 2 ควรได้เต็ม ข้อ 3 ถ้าได้ d และ a ครบถือว่าพร้อมสอบ</p>
+ <div class="grid">${Q.map((q,i)=>`<a href="#q${i}" data-n="${i}" class="${S.mc[i]===q[2]?'right':'wrong'}">${i+1}</a>`).join('')}</div>
+ <div class="row"><button class="ghost" data-go="essay">ไปตรวจอัตนัย</button><button class="ghost" id="again">ทำใหม่</button></div>
+ <div id="confirm" class="row" hidden><span>ลบคำตอบทั้งหมดแล้วเริ่มใหม่?</span><button id="yes">ลบและเริ่มใหม่</button><button class="ghost" id="no">ยกเลิก</button></div></div>
+ ${REF}<h2>เฉลยปรนัย</h2>${Q.map((q,i)=>qcard(q,i,true)).join('')}
+ <h2 id="essay">เฉลยอัตนัย</h2>${E.map((e,i)=>`<div class="card"><h3>${e[0]}</h3><p>${e[1]}</p>${e[2].map(p=>{const k=i+p[0];return `<div class="part"><p><b>${p[0]})</b> ${p[2]} (${p[1]} คะแนน)</p><div class="mute">คำตอบของคุณ</div><p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(S.es[k]||'')||(k==='1จ'&&S.draw?'':'— ไม่ได้ตอบ —')}</p>${k==='1จ'&&S.draw?`<img class="draw" alt="ภาพที่คุณวาด" src="${S.draw.startsWith('data:image/png')?esc(S.draw):''}">`:''}<div class="sol"><b>เฉลย</b><br>${p[3]}</div><label class="row">คะแนนที่ได้<input type="number" id="s${k}" data-s="${k}" data-max="${p[1]}" min="0" max="${p[1]}" step="0.5" value="${S.self[k]??''}"> / ${p[1]}</label></div>`}).join('')}</div>`).join('')}
+ <button data-go="app">กลับไปดูคะแนนรวม</button>`;
+ const sum=()=>{const es=Object.values(S.self).reduce((a,b)=>a+(+b||0),0),n=Object.keys(S.self).length;$('#esum').textContent=n?`${es}/${EMAX} (ให้แล้ว ${n}/${partKeys.length} ข้อย่อย)`:'ยังไม่ได้ให้คะแนน';$('#tsum').textContent=n?`${mc+es}/${TOTAL}`:`รอคะแนนอัตนัย (ปรนัย ${mc}/${TOTAL})`};
+ app.querySelectorAll('[data-s]').forEach(n=>n.onchange=()=>{if(n.value==='')delete S.self[n.dataset.s];else{const v=Math.min(+n.dataset.max,Math.max(0,+n.value));n.value=v;S.self[n.dataset.s]=v}save();sum()});
+ app.querySelectorAll('[data-n]').forEach(a=>a.onclick=ev=>{ev.preventDefault();go('q'+a.dataset.n)});
+ app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+ $('#again').onclick=()=>$('#confirm').hidden=false;$('#no').onclick=()=>$('#confirm').hidden=true;
+ $('#yes').onclick=()=>{const {name,sid,seat,nick}=S;S=Object.assign(fresh(),{name,sid,seat,nick});save();intro();scrollTo(0,0)};
+ sum();
+}
+/* ===== cartoon crystal, mascot, live leaderboard ===== */
+const QUAL=15,NQ=Q.length;
+const crystal=party=>{const h=60,f=[0,90,180,270].map(a=>`<i style="transform:rotateY(${a}deg) translateZ(${h}px)"></i>`).join('')+[90,-90].map(a=>`<i style="transform:rotateX(${a}deg) translateZ(${h}px)"></i>`).join('');
+ const cs=['var(--pink)','var(--accent)'];let at='',n=0;
+ for(const x of[-1,1])for(const y of[-1,1])for(const z of[-1,1]){at+=`<div class="at" style="--x:${x*h}px;--y:${y*h}px;--z:${z*h}px"><span class="ball" style="--c:${cs[n%2]};--d:${(n*.27).toFixed(2)}s"><u></u><u></u></span></div>`;n++}
+ at+=`<div class="at" style="--x:0px;--y:0px;--z:0px"><span class="ball big" style="--c:var(--sun);--d:.1s"><u></u><u></u></span></div>`;
+ return `<div class="stage${party?' party':''}" aria-hidden="true"><div class="crys">${f}${at}</div></div>`};
+const dur=ms=>{const s=Math.round(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const hopMini=()=>{const m=$('#mini');if(m){m.classList.remove('hop');void m.offsetWidth;m.classList.add('hop')}};
+document.addEventListener('change',e=>{if(e.target.type==='radio')hopMini()});
+function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=document.createElement('div');c.className='conf';
+ c.innerHTML=Array.from({length:36},(_,i)=>`<s style="left:${Math.random()*100}%;background:${['var(--pink)','var(--sun)','var(--mint)','var(--accent)'][i%4]};--t:${(2+Math.random()*1.8).toFixed(2)}s;--dx:${Math.round(Math.random()*160-80)}px"></s>`).join('');
+ document.body.appendChild(c);setTimeout(()=>c.remove(),4200)}
+
+let DB=null,UID=null,LB=[],lbState='load',lbTab='score',online=1,syncing=false,syncErr=false;
+const myMC=()=>Q.filter((q,i)=>S.mc[i]===q[2]).length;
+async function initLive(){
+ if(typeof claude==='undefined'){lbState='off';return renderBoards()}
+ try{const u=await claude.use('user');UID=u?await u.id():null}catch(e){}
+ try{const r=await claude.use('room');if(r){r.presence({on:1});r.onPeers(c=>{online=Math.max(1,c.peers.length);renderBoards()})}}catch(e){}
+ try{DB=await claude.use('db')}catch(e){}
+ if(!DB){lbState='off';return renderBoards()}
+ const t=setTimeout(()=>{if(lbState==='load'){lbState='slow';renderBoards()}},10000);
+ DB.collection('scores').limit(1000).onSnapshot(s=>{clearTimeout(t);LB=s.docs.map(d=>({id:d.id,...d.data()}));lbState='ok';renderBoards();syncScore()},e=>{clearTimeout(t);lbState='err';renderBoards()});
+}
+async function syncScore(){
+ if(S.status!=='done'||S.pub||!DB||!UID||syncing)return;syncing=true;
+ try{const ref=DB.doc('scores/'+UID),cur=(await ref.get()).data()||{},mc=myMC(),ms=S.used;
+  const nm=(S.nick||S.name||'').trim().slice(0,24)||'ไม่ระบุชื่อ';
+  const better=cur.mc===undefined||mc>cur.mc||(mc===cur.mc&&ms<cur.ms);
+  const o={nm,n:(cur.n||0)+1,at:Date.now(),mc:better?mc:cur.mc,ms:better?ms:cur.ms,hit:better?Q.map((q,i)=>S.mc[i]===q[2]?1:0).join(''):cur.hit};
+  if(cur.fms!==undefined){o.fms=cur.fms;o.fmc=cur.fmc}
+  if(mc>=QUAL&&(cur.fms===undefined||ms<cur.fms)){o.fms=ms;o.fmc=mc}
+  await ref.set(o);S.pub=true;syncErr=false;save();
+ }catch(e){syncErr=true}
+ syncing=false;renderBoards();
+}
+const medal=['🥇','🥈','🥉'];
+const li=(r,i,v,s)=>`<li class="${r.id===UID?'me':''}"><span class="rk">${i<3?medal[i]:i+1}</span><span class="nm">${esc(r.nm||'ไม่ระบุชื่อ')}${r.id===UID?' <em>คุณ</em>':''}</span><b>${v}</b><span class="tm">${s}</span></li>`;
+function list(rows,v,s){const top=rows.slice(0,10).map((r,i)=>li(r,i,v(r),s(r)));const k=rows.findIndex(r=>r.id===UID);
+ if(k>=10)top.push('<li class="mute" style="display:block;text-align:center;border:0">⋯</li>',li(rows[k],k,v(rows[k]),s(rows[k])));
+ return rows.length?`<ol class="lr">${top.join('')}</ol>`:'<p class="mute">ยังไม่มีใครส่งข้อสอบ เป็นคนแรกเลย!</p>'}
+function boardHTML(){
+ const msg={load:'กำลังเชื่อมต่อกระดานคะแนน…',slow:'เชื่อมต่อช้า ข้อมูลอาจไม่ใช่ล่าสุด',off:'กระดานคะแนนออนไลน์ใช้ได้เมื่อเปิดผ่านลิงก์ที่แชร์และลงชื่อเข้าใช้ Claude',err:'โหลดกระดานคะแนนไม่สำเร็จ ลองเปิดหน้านี้ใหม่'}[lbState];
+ let body='';
+ if(lbState==='ok'){
+  if(lbTab==='score')body=list([...LB].sort((a,b)=>b.mc-a.mc||a.ms-b.ms),r=>r.mc+'/'+NQ,r=>dur(r.ms))+'<p class="mute">เรียงตามคะแนนปรนัย (ตรวจอัตโนมัติ) ถ้าเท่ากันดูเวลาที่ใช้น้อยกว่า · เวลา นาที:วินาที</p>';
+  else if(lbTab==='speed')body=list(LB.filter(r=>r.fms!==undefined).sort((a,b)=>a.fms-b.fms),r=>dur(r.fms),r=>r.fmc+'/'+NQ)+`<p class="mute">นับเฉพาะรอบที่ทำปรนัยได้ตั้งแต่ ${QUAL}/${NQ} ข้อ เพื่อไม่ให้ส่งเปล่าแล้วชนะ</p>`;
+  else{const n=LB.length;if(!n)body='<p class="mute">ยังไม่มีสถิติ</p>';else{
+   const avg=LB.reduce((a,r)=>a+r.mc,0)/n,top=Math.max(...LB.map(r=>r.mc)),full=LB.filter(r=>r.mc===NQ).length,fs=LB.filter(r=>r.fms!==undefined).map(r=>r.fms),att=LB.reduce((a,r)=>a+(r.n||1),0);
+   const acc=Q.map((q,i)=>LB.filter(r=>r.hit&&r.hit[i]==='1').length/LB.filter(r=>r.hit).length),hard=acc.indexOf(Math.min(...acc)),easy=acc.indexOf(Math.max(...acc));
+   const bins=[0,0,0,0,0];LB.forEach(r=>bins[Math.min(4,Math.floor((r.mc-1<0?0:r.mc-1)/5))]++);const mx=Math.max(...bins,1);
+   body=`<div class="sg"><div><b>${n}</b><span>ผู้เข้าสอบ (${att} รอบ)</span></div><div><b>${avg.toFixed(1)}</b><span>คะแนนปรนัยเฉลี่ย</span></div><div><b>${top}/${NQ}</b><span>คะแนนสูงสุด (${full} คนได้เต็ม)</span></div><div><b>${fs.length?dur(Math.min(...fs)):'–'}</b><span>เวลาเร็วสุดที่ผ่านเกณฑ์</span></div><div><b>ข้อ ${hard+1}</b><span>ผิดมากสุด (ถูก ${Math.round(acc[hard]*100)}%)</span></div><div><b>ข้อ ${easy+1}</b><span>ง่ายสุด (ถูก ${Math.round(acc[easy]*100)}%)</span></div></div>
+   <div class="hist">${bins.map((b,i)=>`<div><span>${b}</span><i style="height:${Math.max(3,b/mx*66)}px"></i><span>${['0–5','6–10','11–15','16–20','21–25'][i]}</span></div>`).join('')}</div>`}}
+ }else body=`<p class="mute">${msg}</p>`;
+ let st='';if(S.status==='done'){st=S.pub?'✅ บันทึกคะแนนของคุณลงกระดานแล้ว':syncErr?'⚠️ บันทึกไม่สำเร็จ: บัญชีนี้อ่านได้อย่างเดียว ขอสิทธิ์ผู้ร่วมแก้ไข (Contributor) จากเจ้าของลิงก์':DB&&UID?'กำลังบันทึกคะแนน…':'ยังบันทึกคะแนนไม่ได้ ต้องเปิดผ่านลิงก์ที่แชร์และลงชื่อเข้าใช้'}
+ return `<h3>กระดานผู้นำ <span class="live"><i></i>สด · ออนไลน์ ${online} คน</span></h3>${st?`<p>${st}</p>`:''}<div class="tabs">${[['score','คะแนนสูงสุด'],['speed','เร็วที่สุด'],['stats','สถิติรวม']].map(t=>`<button class="ghost" data-tab="${t[0]}" aria-pressed="${lbTab===t[0]}">${t[1]}</button>`).join('')}</div>${body}`}
+function renderBoards(){document.querySelectorAll('.lb').forEach(e=>e.innerHTML=boardHTML())}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){lbTab=b.dataset.tab;renderBoards()}});
+
+const _intro=intro;intro=function(){_intro();
+ app.firstElementChild.prepend(Object.assign(document.createElement('div'),{innerHTML:crystal(false)}).firstChild);
+ const l=document.createElement('label');l.className='f';l.innerHTML='ชื่อที่แสดงบนกระดานผู้นำ (ไม่บังคับ)<input type="text" id="nick" maxlength="24" placeholder="ชื่อเล่น หรือเว้นว่างให้ใช้ชื่อ-สกุล">';
+ $('#start').before(l);$('#nick').value=S.nick||'';$('#nick').oninput=e=>{S.nick=e.target.value;save()};
+ app.insertAdjacentHTML('beforeend','<div class="card lb"></div>');renderBoards()};
+const _result=result;result=function(){_result();const mc=myMC(),f=app.firstElementChild;
+ f.prepend(Object.assign(document.createElement('div'),{innerHTML:crystal(mc>=QUAL)}).firstChild);
+ f.querySelector('h1').insertAdjacentHTML('afterend',`<p class="cheer">${mc>=20?'เยี่ยมมาก! ถึงเกณฑ์แนะนำแล้ว':mc>=QUAL?'ดีเลย ทบทวนข้อที่พลาดอีกนิดก็ถึงแล้ว':'ไม่เป็นไร ดูเฉลยแล้วลองใหม่อีกรอบนะ'}</p>`);
+ f.insertAdjacentHTML('afterend','<div class="card lb"></div>');renderBoards();if(mc>=20)confetti()};
+const _finish=finish;finish=function(a){_finish(a);syncScore()};
+initLive();
+
+$('#submitTop').onclick=ask;$('#toNav').onclick=()=>go('nav');
+if(S.status==='run'){if(Date.now()>=S.end)finish(true);else exam()}else if(S.status==='done')result();else intro();
+</script>
+
+</body></html>
